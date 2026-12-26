@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shivam Mulage | Python Backend Developer</title>
+
+    <meta name="description" content="Portfolio of Shivam Mulage, Python Backend Developer skilled in Python, Flask and MySQL.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                SHIVAM<span>.DEV</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Hire Me</a>
+
+            <button class="menu-btn" id="menuBtn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <span class="status">
+                    ● Open to Opportunities
+                </span>
+
+                <p class="intro">HELLO, I'M</p>
+
+                <h1>
+                    Shivam <span>Mulage</span>
+                </h1>
+
+                <h2>Python Backend Developer</h2>
+
+                <p class="hero-description">
+                    I build practical web applications using Python,
+                    Flask and MySQL. I enjoy solving problems and
+                    developing useful software solutions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn primary-btn">
+                        View My Projects →
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/shivam071205-arch"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shivam-mulage-6bb443397"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Profile Photo -->
+            <div class="hero-image">
+
+                <div class="profile-frame">
+
+                    <img src="profile.jpeg" alt="Shivam Mulage"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="profile-placeholder">
+                        SM
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <span>GET TO KNOW ME</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    I am a BSc Computer Science student interested in
+                    Python development and backend technologies.
+
+                    I have practical experience building web applications
+                    using Python, Flask, MySQL, HTML and CSS.
+
+                    I have worked on projects such as Student Task Manager
+                    and Student Performance Tracking System.
+
+                    My goal is to become a skilled software developer
+                    and build useful real-world applications.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>MY TECHNICAL KNOWLEDGE</span>
+                    <h2>My Skills</h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🐍</div>
+                        <h3>Python</h3>
+                        <p>Programming and problem solving</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">⚙️</div>
+                        <h3>Flask</h3>
+                        <p>Backend web development</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🗄️</div>
+                        <h3>MySQL</h3>
+                        <p>Database management and SQL</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML</h3>
+                        <p>Web page structure</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS</h3>
+                        <p>Web design and styling</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">📱</div>
+                        <h3>Bootstrap</h3>
+                        <p>Responsive web design</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <span>MY RECENT WORK</span>
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="images/student-task-manager.png"
+                             alt="Student Task Manager screenshot">
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-status live">
+                            ● Deployed
+                        </span>
+
+                        <h3>Student Task Manager</h3>
+
+                        <p>
+                            A web application for managing students,
+                            task assignments, attendance and
+                            student performance reports.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://student-task-manager-gqzc.onrender.com"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Live Demo →
+                            </a>
+
+                            <a href="https://github.com/shivam071205-arch/student-task-manager.git"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="images/student-performance.png"
+                             alt="Student Performance Tracking System screenshot">
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-status progress">
+                            In Development
+                        </span>
+
+                        <h3>Student Performance Tracking System</h3>
+
+                        <p>
+                            A system designed to track student academic
+                            performance, attendance and progress
+                            through reports.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>MySQL</span>
+                            <span>HTML</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="YOUR_SECOND_PROJECT_GITHUB_URL"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>LET'S CONNECT</span>
+                    <h2>Contact Me</h2>
+                </div>
+
+                <p>
+                    I'm open to internship opportunities,
+                    collaborations and entry-level developer roles.
+                </p>
+
+                <a href="mailto:shivam071205@gmail.com"
+                   class="btn primary-btn">
+                    Send Me an Email →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Shivam Mulage. All Rights Reserved.</p>
+
+        <p>
+            Designed & Built with HTML, CSS and JavaScript.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
